@@ -3,7 +3,7 @@ import Child from './Child';
 import './App.css';
 
 function App() {
-  const message = "Hello from Parent!";
+  const message = "welcome to the world!";
   const user = { name: "John", age: 30 };
 
   return (
